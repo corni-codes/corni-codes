@@ -2,4 +2,4 @@
 i'm a junior backend developer focused on building web applications with python and Django
 
 ## Tech stack: 
-Python, Django, Html, Css, Bootstrap 
+Python, Django, Html, Css
