@@ -1,5 +1,5 @@
 # Hi, i'm Fada cornelius salasi
-i'm a junior backend developer focused on building web applications with python and Django
+i'm a backend developer focused on building web applications with python and Django
 
 ## Tech stack: 
-Python, Django, Html, Css
+Python, Django, Html, Css, Django_Restframework 
