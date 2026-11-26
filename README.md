@@ -1,5 +1,5 @@
 
-# Hi, I'm Corni 👋
+# Hi, I'm Cornelius 👋
 
 I'm a Backend Developer focused on building web applications with Python and Django, with an interest in database design, API development, and backend architecture.
 
