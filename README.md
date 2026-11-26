@@ -35,5 +35,4 @@ A Django-powered blogging platform built with PostgreSQL, featuring blog content
 
 - Advanced Django and Django REST Framework
 - Backend security and testing
-- Software architecture and system design
 
